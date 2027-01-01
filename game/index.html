@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAST ROCK — Championship Point</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stageWrap" aria-label="LAST ROCK curling game">
+  <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+  <section id="controlBar" aria-label="Shot controls">
+    <div class="callGroup" role="group" aria-label="Shot call">
+      <button id="callDraw" type="button" class="callBtn isActive">1 · DRAW</button>
+      <button id="callGuard" type="button" class="callBtn">2 · GUARD</button>
+      <button id="callTakeout" type="button" class="callBtn">3 · TAKEOUT</button>
+      <button id="callFreeze" type="button" class="callBtn">4 · FREEZE</button>
+    </div>
+    <label class="weightBox" for="weightRange">
+      <span>WEIGHT <strong id="weightValue">62</strong></span>
+      <input id="weightRange" type="range" min="20" max="100" step="1" value="62">
+    </label>
+    <button id="throwBtn" type="button">THROW · SPACE</button>
+    <button id="sweepBtn" type="button">HOLD TO SWEEP · S</button>
+    <button id="newMatchBtn" type="button">NEW MATCH</button>
+  </section>
+
+  <p id="statusLine" role="status">Aim with the mouse, set the weight, then throw.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
